@@ -40,7 +40,7 @@ function practiceGraph(site) {
       "@type": ["MedicalBusiness", "ProfessionalService"],
       "@id": `${site.url}/#practice`,
       name: site.name,
-      alternateName: site.legalName,
+      alternateName: site.shortName,
       url: `${site.url}/`,
       email: site.email,
       priceRange: "$70 - $500",

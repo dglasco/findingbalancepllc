@@ -38,7 +38,9 @@ export default {
   url,
   canonicalUrl: CANONICAL,
   isPreview,
-  name: "Finding Balance Counseling",
+  name: "Finding Balance Counseling, PLLC",
+  // The short form people search for; the schema lists it as alternateName.
+  shortName: "Finding Balance Counseling",
   legalName: "Finding Balance Counseling, PLLC",
   clinician: "Reem Glasco, LPC-S",
 
