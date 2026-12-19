@@ -100,8 +100,8 @@ priority: 0.8
       <summary>How much is a session?</summary>
       <div class="answer-body">
         <p>$240 for a 50-minute online session with Reem, self-pay. Trail walk and movement
-        sessions are $125 for an hour. The practice's LPC Associates range from $100 to $150
-        depending on the associate, with limited sliding-scale places starting at $70. Anyone
+        sessions are $125 for an hour. The practice's LPC Associates range from {{ associateStats.individualRange }}
+        depending on the associate, with limited sliding-scale places starting at {{ associateStats.slidingFrom }}. Anyone
         paying out of pocket is entitled to a written
         <a href="/contact/forms/">Good Faith Estimate</a> before treatment begins.</p>
   <p>Every fee the practice charges, in one place.</p>
@@ -111,7 +111,7 @@ priority: 0.8
         <div><dt>Equine sessions</dt><dd>$185 to $240 for a session of 1.5 to 2 hours, in person in Dripping Springs, Texas</dd></div>
         <div><dt>LPC supervision</dt><dd>$425 a month, including three individual hours and one group hour</dd></div>
         <div><dt>Agency supervision contract</dt><dd>$500 a month on a three-month contract</dd></div>
-        <div><dt>Equine-assisted supervision</dt><dd>$60 per session, optional</dd></div>
+        <div><dt>Equine-assisted supervision</dt><dd>Optional; a fee may apply</dd></div>
         <div><dt>EMDR consultation</dt><dd>$185 per individual hour; free for Reem's own LPC associates</dd></div>
         <div><dt>Equine training for therapists</dt><dd>Fees set per offering; see retreats and training</dd></div>
         <div><dt>Retreats and ethics CEUs</dt><dd>Fees set per offering; included in supervision where noted</dd></div>
@@ -153,7 +153,7 @@ priority: 0.8
       <div class="answer-body">
         <p>No. The associates are independent clinicians under Reem's supervision, each running
           their own billing, and none of them bills Blue Cross Blue Shield. Sessions with an
-          associate are self-pay, from $100 to $150 depending on the associate, with limited
+          associate are self-pay, from {{ associateStats.individualRange }} depending on the associate, with limited
           sliding-scale places. Each one is listed with a direct contact route on the
           <a href="/therapy/associates/">associates page</a>.</p>
       </div>
@@ -218,7 +218,7 @@ priority: 0.8
     <summary>Do you work with horses?</summary>
     <div class="answer-body">
       <p>Yes. Equine-assisted sessions are available near Dripping Springs, Texas, for clients,
-      for LPC associates in supervision at $60 a session, and as optional training for
+      for LPC associates in supervision (a fee may apply), and as optional training for
       therapists who want to work with horses themselves.</p>
           <p><a href="/therapy/equine/">Equine-assisted therapy near Dripping Springs</a>.</p>
     </div>

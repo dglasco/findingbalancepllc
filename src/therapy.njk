@@ -129,7 +129,7 @@ schema: [{"@type": "Service", "@id": "https://reemglascolpc.com/therapy#service"
         NARM or EMDR training, so that sentence advertised training they do
         not hold. The true version is the supervision, which is what a client
         actually gets from Reem when they see an associate. -#}
-    <p class="intro-wide">Most new clients start with one of the practice's six LPC Associates.
+    <p class="intro-wide">Most new clients start with one of the practice's {{ associateStats.countWord }} LPC Associates.
     Each brings their own training, listed on their card, and each is supervised by Reem, four
     hours a month, so a second experienced clinician is thinking about your case. Fees are lower
     and openings sooner. Reem keeps a small caseload alongside supervising and consulting, so her
@@ -151,7 +151,7 @@ schema: [{"@type": "Service", "@id": "https://reemglascolpc.com/therapy#service"
       </a>
       <a href="/therapy/associates/">
         <h3>Working with an associate</h3>
-        <p>Six LPC Associates, $100 to $150 a session with sliding-scale places, and sooner
+        <p>{{ associateStats.countWord | capitalize }} LPC Associates, {{ associateStats.individualRange }} a session with sliding-scale places, and sooner
           availability. Supervised by Reem, so the clinical approach is the same lineage.</p>
       </a>
       <a href="/contact/">
@@ -182,7 +182,7 @@ schema: [{"@type": "Service", "@id": "https://reemglascolpc.com/therapy#service"
         <tr>
           <td>Online, anywhere in Texas</td>
           <td><a href="/therapy/associates/">An LPC Associate</a>, supervised by Reem</td>
-          <td>$100 to $150, sliding scale from $70</td>
+          <td>{{ associateStats.individualRange }}, sliding scale from {{ associateStats.slidingFrom }}</td>
           <td>50 minutes</td>
         </tr>
         <tr>

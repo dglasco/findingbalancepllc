@@ -59,7 +59,7 @@ priority: 0.85
         <p>
           {%- if a.feeIndividual %}<strong>{{ a.fee }}</strong>{% if a.feeSlidingFrom %},
           {{ a.sliding | lower }}{% endif %}. {{ a.consult }}.
-          {%- else %}Fees are discussed in the free consultation.{% endif %}<br>
+          {%- elif a.placeholder %}<a href="/contact/">Ask the practice for an introduction</a>.{% else %}Fees are discussed in the free consultation.{% endif %}<br>
           {%- if a.email %}<a href="mailto:{{ a.email }}">{{ a.email }}</a>{% endif %}
           {%- if a.email and a.phone %} &middot; {% endif %}
           {%- if a.phone %}{{ a.phone }}{% endif %}

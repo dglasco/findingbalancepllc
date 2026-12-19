@@ -39,7 +39,7 @@ export default {
   canonicalUrl: CANONICAL,
   isPreview,
   name: "Finding Balance Counseling",
-  legalName: "Finding Balance Counseling PLLC",
+  legalName: "Finding Balance Counseling, PLLC",
   clinician: "Reem Glasco, LPC-S",
 
   // One address for the whole site. It was two, and the second was a personal
@@ -199,7 +199,7 @@ export default {
     "Individual therapy is $240 for a 50-minute online session, self-pay. Blue Cross Blue Shield is accepted; other plans are self-pay.",
     "Trail walk and movement therapy is $125 for a one-hour session, in person in Texas, adults only.",
     "Modalities: IFS-informed EMDR (the clinical focus), Somatic Experiencing (SEP), NARM, EMDR certified with ASSYST, PRECI and IGTP-OTS, Brainspotting, BASE-P.",
-    "Optional equine-assisted supervision and mindfulness retreats near Dripping Springs, Texas; equine supervision sessions are $60 each.",
+    "Optional equine-assisted supervision and mindfulness retreats near Dripping Springs, Texas; equine supervision sessions are optional and a fee may apply.",
     "Annual mindful trail retreat for interns, associates and licensed therapists, plus periodic ethics CEUs for Texas LPCs.",
     "The site publishes a free Texas LPC licensure guide: 3,000 supervised hours, 1,500 direct, an 18-month minimum, four supervision hours a month, no more than 50% group, and a 60-month expiry on the LPC Associate license (22 TAC 681.92).",
   ],
@@ -208,6 +208,9 @@ export default {
   // are identical on both sites (/about/, /contact/) need no entry.
   // Rendered to dist/_redirects, which Cloudflare reads natively.
   redirects: [
+    // Two associates left the roster in December 2026; their pages were live.
+    ["/therapy/associates/sylvia-earl/", "/therapy/associates/"],
+    ["/therapy/associates/heather-johnston/", "/therapy/associates/"],
     ["/contact/client-portal/", "/contact/"],
     ["/wp-content/uploads/2020/02/privacy-policy.pdf", "/privacy/"],
     ["/supervision/", "/for-therapists/lpc-supervision/"],

@@ -11,7 +11,7 @@ layout: layouts/base.njk
 tags: pages
 eleventyComputed:
   title: "{{ who.name }}, {{ who.credential }} | Finding Balance Counseling"
-  description: "{{ who.name }}, {{ who.credential }} at Finding Balance Counseling, Austin, supervised by Reem Glasco, LPC-S. {{ who.fee.split(',')[0] }}."
+  description: "{{ who.name }}, {{ who.credential }} at Finding Balance Counseling, Austin, supervised by Reem Glasco, LPC-S. {% if who.placeholder %}Details coming soon{% else %}{{ who.fee.split(',')[0] }}{% endif %}."
   nav: "{{ who.name }}"
   order: 7.5
   priority: 0.6
@@ -25,7 +25,10 @@ inNav: false
       <div class="answer answer--card">
         <p>{{ who.approach }}</p>
       </div>
-      {%- if who.bio %}
+      {%- if who.placeholder %}
+      <p>His fees, the work he focuses on and his contact details will be published here soon.
+      Until then, <a href="/contact/">ask the practice</a> for an introduction.</p>
+      {%- elif who.bio %}
       <p>{{ who.bio | safe }}</p>
       {%- else %}
       <p>{{ who.name }} sees {{ who.sees | lower }} Fees are {{ who.fee | lower }}, and the
@@ -60,11 +63,15 @@ inNav: false
 <section class="band band--sand">
   <div class="shell">
     <h2>What {{ who.name | first_name }} works with</h2>
+    {%- if who.focus.length %}
     <ul class="plain">
       {%- for f in who.focus %}
       <li>{{ f }}</li>
       {%- endfor %}
     </ul>
+    {%- else %}
+    <p>Details coming soon.</p>
+    {%- endif %}
   </div>
 </section>
 
